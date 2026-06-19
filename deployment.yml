@@ -36,7 +36,7 @@ spec:
       serviceAccountName: oc-smart-admin
       containers:
         - name: mcp-server
-          image: registry.ocp4.example.com:8443/mcp-server:v11
+          image: registry.ocp4.example.com:8443/mcp-server:v1
           imagePullPolicy: Always
           ports:
             - containerPort: 8081
