@@ -1,4 +1,3 @@
-mcp
-fastapi
-uvicorn
-starlette
+mcp>=1.28,<2
+uvicorn>=0.30
+starlette>=0.37
